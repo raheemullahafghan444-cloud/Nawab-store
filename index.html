@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171512">
+<title>فروشگاه برند نواب | فروشگاه آنلاین</title>
+<style>
+:root{--ink:#201d19;--muted:#77716a;--cream:#f7f4ef;--paper:#fffdfa;--gold:#b59661;--line:#e8e1d7;--dark:#171512}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.topline{background:var(--dark);color:#eee5d7;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.3px}.wrap{max-width:1200px;margin:auto;padding:0 22px}.header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.headrow{height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:2px;font-weight:bold}.brand small{display:block;font:10px Tahoma;color:var(--gold);letter-spacing:3px;text-align:center;margin-top:3px}.nav{display:flex;gap:24px}.nav a{color:var(--ink);text-decoration:none;font-size:13px}.actions{display:flex;gap:9px}.btn{border:1px solid var(--ink);background:var(--ink);color:white;padding:11px 17px;border-radius:2px;font-size:13px}.btn.light{background:transparent;color:var(--ink);border-color:var(--line)}.btn.gold{background:var(--gold);border-color:var(--gold)}.hero{margin:24px auto 34px;min-height:390px;background:linear-gradient(90deg,rgba(18,16,14,.82),rgba(18,16,14,.1)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover;border-radius:3px;display:flex;align-items:center;color:white}.hero-copy{padding:48px;max-width:560px}.eyebrow{color:#d4b77f;font-size:12px;letter-spacing:2px}.hero h1{font:normal clamp(34px,5vw,58px)/1.3 Georgia,serif;margin:14px 0}.hero p{color:#eee8df;line-height:2;font-size:14px;max-width:420px}.section-head{display:flex;align-items:end;justify-content:space-between;margin:38px 0 18px}.section-head h2{font:normal 28px Georgia,serif;margin:0}.section-head p{color:var(--muted);font-size:12px;margin:7px 0 0}.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}.cat{padding:10px 18px;background:transparent;border:1px solid var(--line);color:var(--muted);font-size:13px}.cat.active,.cat:hover{background:var(--dark);color:white;border-color:var(--dark)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{background:var(--paper);border:1px solid var(--line);position:relative}.product img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#eee}.product-info{padding:14px}.product-type{color:var(--gold);font-size:10px}.product h3{font-size:14px;font-weight:normal;margin:8px 0}.price{font-weight:bold;font-size:14px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.mini{border:1px solid var(--line);background:white;padding:8px 10px;font-size:11px}.tag{position:absolute;top:10px;right:10px;background:#fffdfa;padding:6px 9px;font-size:10px}.about{background:#eee8de;margin:54px 0 0;padding:38px 0}.about-inner{display:grid;grid-template-columns:1.2fr 1fr;gap:35px;align-items:center}.about h2{font:normal 30px Georgia,serif}.about p{color:#615b53;line-height:2;font-size:13px}.footer{background:var(--dark);color:#eee5d7;padding:30px 0}.footerrow{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer small{color:#b7afa4}.overlay{position:fixed;inset:0;background:#0007;z-index:10;display:none}.drawer{position:absolute;left:0;top:0;height:100%;width:min(440px,100%);background:var(--paper);padding:22px;overflow:auto}.overlay.show{display:block}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}.close{border:0;background:none;font-size:24px}.cart-line{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.cart-line img{width:68px;height:82px;object-fit:cover}.cart-line strong{font-size:13px}.cart-line small{display:block;color:var(--muted);margin:7px 0}.qty{display:flex;align-items:center;gap:9px}.qty button{border:1px solid var(--line);background:white;width:25px;height:25px}.total{display:flex;justify-content:space-between;font-weight:bold;margin:20px 0}.field{display:block;width:100%;padding:11px;border:1px solid var(--line);background:white;margin:8px 0 13px}.modal{position:fixed;inset:0;background:#0008;z-index:20;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.panel{background:var(--paper);padding:24px;width:min(540px,100%);max-height:90vh;overflow:auto}.panel h3{margin-top:0}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.empty{text-align:center;color:var(--muted);padding:35px 10px}.notice{font-size:11px;color:var(--muted);line-height:1.8}.mobile-menu{display:none}
+@media(max-width:800px){.nav{display:none}.grid{grid-template-columns:repeat(2,1fr);gap:10px}.hero{min-height:330px}.hero-copy{padding:25px}.about-inner{grid-template-columns:1fr}.headrow{height:66px}.brand{font-size:21px}.wrap{padding:0 14px}.section-head h2{font-size:24px}}
+@media(max-width:420px){.actions .btn{padding:9px 10px;font-size:11px}.grid{gap:8px}.product-info{padding:10px}.product h3{font-size:12px}.mini{padding:7px}.hero{margin-top:14px}}
+</style>
+</head>
+<body>
+<div class="topline">کالکشن تازه فصل — ظرافت در هر انتخاب</div>
+<header class="header"><div class="wrap headrow">
+  <div class="brand" id="brandName">فروشگاه برند نواب<small>FASHION • STYLE • ELEGANCE</small></div>
+  <nav class="nav"><a href="#home">خانه</a><a href="#shop">فروشگاه</a><a href="#about">درباره ما</a><a href="#contact">تماس</a></nav>
+  <div class="actions"><button class="btn light" onclick="openAdmin()">مدیریت</button><button class="btn" onclick="openCart()">سبد خرید (<span id="cartCount">0</span>)</button></div>
+</div></header>
+<main class="wrap" id="home">
+<section class="hero"><div class="hero-copy"><div class="eyebrow">THE NEW COLLECTION</div><h1>استایل شما،<br>امضای شماست.</h1><p>انتخابی از لباس‌های زنانه، مردانه و اطفال؛ با نگاهی به زیبایی، کیفیت و سادگی ماندگار.</p><a class="btn gold" href="#shop" style="display:inline-block;text-decoration:none">مشاهده مجموعه</a></div></section>
+<section id="shop">
+<div class="section-head"><div><h2>منتخب فروشگاه</h2><p>قطعاتی برای هر سلیقه و هر روز</p></div><span class="notice" id="productCount"></span></div>
+<div class="categories" id="categories"><button class="cat active" data-cat="همه">همه محصولات</button><button class="cat" data-cat="زنانه">زنانه</button><button class="cat" data-cat="مردانه">مردانه</button><button class="cat" data-cat="اطفال">اطفال</button></div>
+<div class="grid" id="products"></div>
+</section>
+</main>
+<section class="about" id="about"><div class="wrap about-inner"><div><div class="eyebrow">OUR PHILOSOPHY</div><h2>زیبایی در انتخاب‌های ساده است.</h2><p>در فروشگاه ما، هر لباس با دقت انتخاب می‌شود تا ترکیبی از راحتی، کیفیت و استایل را به شما هدیه کند. مجموعه‌های ما برای تمام اعضای خانواده در نظر گرفته شده‌اند.</p></div><div><p>✦ کیفیت و انتخاب با سلیقه<br><br>✦ مجموعه‌های زنانه، مردانه و اطفال<br><br>✦ سفارش آسان و پشتیبانی مستقیم</p></div></div></section>
+<footer class="footer" id="contact"><div class="wrap footerrow"><div><div class="brand" id="footerName">فروشگاه برند نواب</div><small>فروشگاه آنلاین لباس</small></div><div><small>واتساپ: ۰۷۹۱۹۹۸۱۳۵<br>آدرس: چهاراهی ملک اصغر، مرکز تجارتی داودزی، منزل B1، دوکان نمبر 001، فروشگاه نواب</small></div><button class="btn gold" onclick="contactWhatsApp()">تماس در واتساپ</button></div></footer>
+
+<div class="overlay" id="cartOverlay" onclick="if(event.target===this)closeCart()"><aside class="drawer"><div class="drawer-head"><h3>سبد خرید شما</h3><button class="close" onclick="closeCart()">×</button></div><div id="cartItems"></div><div id="checkoutArea"></div></aside></div>
+<div class="modal" id="adminModal"><div class="panel"><div class="drawer-head"><h3>پنل مدیریت فروشگاه</h3><button class="close" onclick="closeAdmin()">×</button></div>
+<p class="notice">محصولات و تنظیمات در همین مرورگر ذخیره می‌شوند. برای سفارش واتساپی، شماره خود را با کد کشور وارد کنید؛ فقط عدد، بدون +.</p>
+<label>نام فروشگاه<input class="field" id="storeInput" placeholder="نام بوتیک"></label>
+<label>شماره واتساپ<input class="field" id="waInput" placeholder="مثلاً 937XXXXXXXX"></label>
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h4>افزودن محصول</h4><div class="admin-grid">
+<input class="field" id="pName" placeholder="نام لباس"><select class="field" id="pCat"><option>زنانه</option><option>مردانه</option><option>اطفال</option></select>
+<input class="field" id="pPrice" type="number" placeholder="قیمت (افغانی)"><input class="field" id="pSize" placeholder="سایز / رنگ">
+</div><input class="field" id="pImage" placeholder="لینک عکس محصول (اختیاری)">
+<button class="btn" onclick="addProduct()">افزودن محصول</button>
+<h4 style="margin-top:22px">مدیریت محصولات</h4><div id="adminProducts"></div>
+<div style="display:flex;gap:8px;margin-top:16px"><button class="btn gold" onclick="saveSettings()">ذخیره تنظیمات</button><button class="btn light" onclick="resetDemo()">بازگشت به نمونه اولیه</button></div>
+</div></div>
+<script>
+const demo=[
+{id:1,name:"پیراهن زنانه کلاسیک",cat:"زنانه",price:1850,size:"S / M / L",img:"https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"مانتو مینیمال",cat:"زنانه",price:2400,size:"M / L / XL",img:"https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"پیراهن مردانه",cat:"مردانه",price:1650,size:"M / L / XL",img:"https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"ست راحتی اطفال",cat:"اطفال",price:950,size:"2 تا 8 سال",img:"https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=80"}
+];
+let products=JSON.parse(localStorage.getItem("boutique_products")||"null")||demo;
+let cart=JSON.parse(localStorage.getItem("boutique_cart")||"{}");
+let settings=JSON.parse(localStorage.getItem("boutique_settings")||'{"name":"فروشگاه برند نواب","wa":"93791998135"}');
+if(!settings.name || settings.name==="بوتیک شما") settings.name="فروشگاه برند نواب";
+if(!settings.wa) settings.wa="93791998135";
+localStorage.setItem("boutique_settings",JSON.stringify(settings));
+let active="همه";
+const money=n=>Number(n||0).toLocaleString("en-US")+" افغانی";
+function persist(){localStorage.setItem("boutique_products",JSON.stringify(products));localStorage.setItem("boutique_cart",JSON.stringify(cart));}
+function render(){
+document.getElementById("brandName").innerHTML=settings.name+'<small>FASHION • STYLE • ELEGANCE</small>';document.getElementById("footerName").textContent=settings.name;
+let list=products.filter(p=>active==="همه"||p.cat===active);document.getElementById("productCount").textContent=list.length+" محصول";
+document.getElementById("products").innerHTML=list.map(p=>`<article class="product"><span class="tag">${p.cat}</span><img src="${esc(p.img)}" alt="${esc(p.name)}" onerror="this.src='https://placehold.co/600x800/f0ece5/6f6558?text=Fashion'"><div class="product-info"><div class="product-type">${p.cat}</div><h3>${esc(p.name)}</h3><div class="price">${money(p.price)}</div><div class="product-bottom"><span class="notice">${esc(p.size||"")}</span><button class="mini" onclick="addCart(${p.id})">افزودن +</button></div></div></article>`).join("")||'<div class="empty">محصولی در این دسته نیست.</div>';
+document.getElementById("cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0);
+document.querySelectorAll(".cat").forEach(b=>b.classList.toggle("active",b.dataset.cat===active));
+}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>{active=b.dataset.cat;render()});
+function addCart(id){cart[id]=(cart[id]||0)+1;persist();render();renderCart();}
+function openCart(){document.getElementById("cartOverlay").classList.add("show");renderCart()}
+function closeCart(){document.getElementById("cartOverlay").classList.remove("show")}
+function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];persist();render();renderCart()}
+function renderCart(){
+let entries=Object.entries(cart).filter(([id,q])=>q>0&&products.some(p=>p.id==id));let total=0;
+document.getElementById("cartItems").innerHTML=entries.map(([id,q])=>{let p=products.find(x=>x.id==id);total+=p.price*q;return `<div class="cart-line"><img src="${esc(p.img)}"><div style="flex:1"><strong>${esc(p.name)}</strong><small>${money(p.price)}</small><div class="qty"><button onclick="changeQty(${id},-1)">−</button>${q}<button onclick="changeQty(${id},1)">+</button></div></div></div>`}).join("")||'<div class="empty">سبد خرید شما خالی است.</div>';
+document.getElementById("checkoutArea").innerHTML=entries.length?`<div class="total"><span>مجموع</span><span>${money(total)}</span></div><label>نام شما<input class="field" id="buyerName" placeholder="نام مشتری"></label><label>شماره تماس<input class="field" id="buyerPhone" placeholder="شماره تماس"></label><label>آدرس تحویل<textarea class="field" id="buyerAddress" rows="2" placeholder="آدرس شما"></textarea></label><button class="btn gold" style="width:100%" onclick="checkout()">ثبت سفارش در واتساپ</button><p class="notice">با زدن دکمه، متن سفارش در واتساپ آماده ارسال می‌شود. سفارش پس از تأیید فروشگاه نهایی است.</p>`:"";
+}
+function checkout(){
+if(!settings.wa){alert("لطفاً ابتدا شماره واتساپ فروشگاه را از پنل مدیریت ثبت کنید.");openAdmin();return}
+let name=document.getElementById("buyerName").value.trim(),phone=document.getElementById("buyerPhone").value.trim(),addr=document.getElementById("buyerAddress").value.trim();
+if(!name||!phone){alert("لطفاً نام و شماره تماس را وارد کنید.");return}
+let lines=Object.entries(cart).map(([id,q])=>{let p=products.find(x=>x.id==id);return p?`• ${p.name} × ${q} — ${money(p.price*q)}`:""}).filter(Boolean);
+let total=Object.entries(cart).reduce((s,[id,q])=>s+(products.find(p=>p.id==id)?.price||0)*q,0);
+let msg=`سلام، می‌خواهم این سفارش را ثبت کنم:\n${lines.join("\n")}\nمجموع: ${money(total)}\nنام: ${name}\nتماس: ${phone}\nآدرس تحویل: ${addr}\n\nفروشگاه: فروشگاه برند نواب\nنشانی فروشگاه: چهاراهی ملک اصغر، مرکز تجارتی داودزی، منزل B1، دوکان نمبر 001`;
+window.open("https://wa.me/"+settings.wa+"?text="+encodeURIComponent(msg),"_blank");
+}
+function openAdmin(){document.getElementById("adminModal").classList.add("show");document.getElementById("storeInput").value=settings.name;document.getElementById("waInput").value=settings.wa;renderAdmin()}
+function closeAdmin(){document.getElementById("adminModal").classList.remove("show")}
+function saveSettings(){settings.name=document.getElementById("storeInput").value.trim()||"بوتیک شما";settings.wa=document.getElementById("waInput").value.replace(/\D/g,"");localStorage.setItem("boutique_settings",JSON.stringify(settings));render();alert("تنظیمات ذخیره شد.")}
+function addProduct(){
+let name=document.getElementById("pName").value.trim(),price=Number(document.getElementById("pPrice").value),cat=document.getElementById("pCat").value;
+if(!name||!price){alert("نام و قیمت محصول را وارد کنید.");return}
+products.unshift({id:Date.now(),name,cat,price,size:document.getElementById("pSize").value,img:document.getElementById("pImage").value.trim()||"https://placehold.co/600x800/f0ece5/6f6558?text=Fashion"});
+persist();["pName","pPrice","pSize","pImage"].forEach(id=>document.getElementById(id).value="");render();renderAdmin();
+}
+function removeProduct(id){products=products.filter(p=>p.id!==id);delete cart[id];persist();render();renderAdmin();renderCart()}
+function renderAdmin(){document.getElementById("adminProducts").innerHTML=products.map(p=>`<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px"><span>${esc(p.name)} — ${money(p.price)}</span><button class="mini" onclick="removeProduct(${p.id})">حذف</button></div>`).join("")}
+function resetDemo(){if(confirm("محصولات نمونه جایگزین محصولات فعلی شوند؟")){products=demo;cart={};persist();render();renderAdmin();renderCart()}}
+function contactWhatsApp(){if(!settings.wa){openAdmin();alert("شماره واتساپ فروشگاه را در پنل مدیریت وارد کنید.");return}window.open("https://wa.me/"+settings.wa,"_blank")}
+render();
+</script>
+</body></html>
